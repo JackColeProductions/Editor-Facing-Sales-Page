@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Pages we want in Google. URLs must match each page's <link rel="canonical">
+  exactly (www, no trailing slash). Bump <lastmod> when a page's content
+  meaningfully changes.
+
+  Deliberately left out (they carry noindex until their placeholders are
+  replaced): /clients, /client-sprint, /tipra. When one is ready, switch its
+  robots tag to "index, follow" and add a <url> entry for it here.
+
+  The hiring marketplace (hiring.videoproduction.plus, where clients hire
+  editors; the landing-page popup's "Client" button goes there) is listed
+  too. Google only accepts a URL from another host in this sitemap when the
+  sitemap is submitted in Search Console under a Domain property for
+  videoproduction.plus, which covers every subdomain.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.videoproduction.plus/</loc>
+    <lastmod>2026-10-12</lastmod>
+  </url>
+  <url>
+    <loc>https://hiring.videoproduction.plus/</loc>
+  </url>
+  <url>
+    <loc>https://www.videoproduction.plus/ads</loc>
+    <lastmod>2026-08-19</lastmod>
+  </url>
+  <url>
+    <loc>https://www.videoproduction.plus/terms</loc>
+    <lastmod>2026-08-19</lastmod>
+  </url>
+  <url>
+    <loc>https://www.videoproduction.plus/privacy</loc>
+    <lastmod>2026-08-19</lastmod>
+  </url>
+</urlset>

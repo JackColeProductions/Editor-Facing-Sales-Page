@@ -17,19 +17,72 @@
     <title>Video Production+ | The Gated Marketplace for Elite Video Editors</title>
     <meta name="description" content="VP+ is the exclusive gated freelance marketplace where high-paying clients come to you. Zero outreach. Premium projects. Join 600+ elite video editors." />
     <meta name="author" content="Video Production+" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <!-- The live site is served from www (the bare domain redirects there), so
+         every canonical, og:url and sitemap URL uses www. -->
+    <link rel="canonical" href="https://www.videoproduction.plus/" />
+    <meta property="og:site_name" content="Video Production+" />
     <meta property="og:title" content="Video Production+ | The Gated Marketplace for Elite Video Editors" />
     <meta property="og:description" content="VP+ is the exclusive gated freelance marketplace where high-paying clients come to you. Zero outreach. Premium projects. Join 600+ elite video editors." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@VidProPlus" />
-    <meta property="og:url" content="https://videoproduction.plus/" />
-    <meta property="og:image" content="https://videoproduction.plus/media/og-editor.jpg" />
+    <meta property="og:url" content="https://www.videoproduction.plus/" />
+    <meta property="og:image" content="https://www.videoproduction.plus/media/og-editor.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Video Production+ hero: Stop chasing clients. Start picking them." />
-    <meta name="twitter:image" content="https://videoproduction.plus/media/og-editor.jpg" />
-    <link rel="icon" type="image/png" sizes="256x256" href="./media/Plain%20Logo.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./media/Plain%20Logo.png" />
+    <meta name="twitter:image" content="https://www.videoproduction.plus/media/og-editor.jpg" />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/media/brand/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- Structured data: tells Google who runs the site (Organization) and
+         what to call it in results (WebSite name = the "site name" shown
+         above the URL). Keep name/alternateName in sync with the title. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "OnlineBusiness",
+            "@id": "https://www.videoproduction.plus/#organization",
+            "name": "Video Production+",
+            "alternateName": ["VP+", "Video Production Plus", "VideoProduction+"],
+            "legalName": "Jack Cole Productions Limited",
+            "url": "https://www.videoproduction.plus/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.videoproduction.plus/media/brand/video-production-plus-logo.png",
+              "width": 400,
+              "height": 400
+            },
+            "description": "Video Production+ (VP+) is the gated freelance marketplace where high-paying clients come looking for elite video editors.",
+            "email": "hello@videoproductionplus.com",
+            "founder": { "@type": "Person", "name": "Jack Cole" },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "64 Nile Street",
+              "addressLocality": "London",
+              "postalCode": "N1 7SR",
+              "addressCountry": "GB"
+            },
+            "sameAs": [
+              "https://x.com/VidProPlus",
+              "https://www.instagram.com/vidproplus/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.videoproduction.plus/#website",
+            "name": "Video Production+",
+            "alternateName": ["VP+", "Video Production Plus"],
+            "url": "https://www.videoproduction.plus/",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://www.videoproduction.plus/#organization" }
+          }
+        ]
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.cdnfonts.com" crossorigin />
     <link rel="dns-prefetch" href="https://connect.facebook.net" />
     <link href="https://fonts.cdnfonts.com/css/lufga" rel="stylesheet" media="print" onload="this.media='all'" />

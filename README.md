@@ -54,6 +54,38 @@ railway domain      # generate a public URL
 
 `railway.json` pins the builder to Nixpacks and the start command to `npm start`.
 
+## SEO
+
+Production is served from **`https://www.videoproduction.plus`** (the bare
+domain redirects to www). Every canonical, `og:url` and sitemap entry uses that
+host — keep it that way.
+
+- `robots.txt` — allows everything and points crawlers at the sitemap. These
+  root files must exist as real files: any missing single-segment path
+  (`/robots.txt`, `/favicon.ico`, …) falls through to the `/:code` short-link
+  rewrite in `vercel.json` and gets bounced to the homepage via uploadjuice.
+- `sitemap.xml` — lists only the pages meant to be in Google. Bump a page's
+  `<lastmod>` when its content meaningfully changes. It also lists the hiring
+  marketplace homepage (`hiring.videoproduction.plus`, linked from the
+  portal's "Client" button); Google only accepts that cross-host entry when
+  the sitemap is submitted under a Search Console **Domain** property for
+  `videoproduction.plus`.
+- Homepage `<head>` carries JSON-LD (`OnlineBusiness` + `WebSite`), which sets
+  the site name Google shows ("Video Production+", alt "VP+") and the company
+  details (logo, legal entity, socials). Add new social profiles to `sameAs`.
+- Icons: `favicon.ico`, `apple-touch-icon.png`, `media/brand/icon-192.png`,
+  and the structured-data logo `media/brand/video-production-plus-logo.png`.
+  Keep these URLs stable — Google caches favicons by URL.
+
+**Adding a page:** give it `<link rel="canonical" href="https://www.videoproduction.plus/<path>">`
+(no trailing slash), a matching `og:url`, `<meta property="og:site_name" content="Video Production+">`,
+and a `<url>` entry in `sitemap.xml`.
+
+**Pages held out of Google** (`noindex, follow`, not in the sitemap) until
+their placeholders are replaced: `/clients`, `/client-sprint`, `/tipra`. To
+publish one, change its robots meta to `index, follow` and add it to
+`sitemap.xml`.
+
 ## Design system
 
 | Token        | Value                          | Use                       |

@@ -65,10 +65,12 @@ host — keep it that way.
   (`/robots.txt`, `/favicon.ico`, …) falls through to the `/:code` short-link
   rewrite in `vercel.json` and gets bounced to the homepage via uploadjuice.
 - `sitemap.xml` — lists only the pages meant to be in Google. Bump a page's
-  `<lastmod>` when its content meaningfully changes. It also lists the hiring
-  marketplace homepage (`hiring.videoproduction.plus`, linked from the
-  portal's "Client" button); Google only accepts that cross-host entry when
-  the sitemap is submitted under a Search Console **Domain** property for
+  `<lastmod>` when its content meaningfully changes. It also lists two pages
+  on other subdomains: the hiring marketplace (`hiring.videoproduction.plus`,
+  linked from the portal's "Client" button) and the editor checkout
+  (`checkout.videoproduction.plus/premium-intro`, linked from the pricing
+  CTAs). Google only accepts those cross-host entries when the sitemap is
+  submitted under a Search Console **Domain** property for
   `videoproduction.plus`.
 - Homepage `<head>` carries JSON-LD (`OnlineBusiness` + `WebSite`), which sets
   the site name Google shows ("Video Production+", alt "VP+") and the company

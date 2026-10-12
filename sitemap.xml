@@ -8,9 +8,11 @@
   replaced): /clients, /client-sprint, /tipra. When one is ready, switch its
   robots tag to "index, follow" and add a <url> entry for it here.
 
-  The hiring marketplace (hiring.videoproduction.plus, where clients hire
-  editors; the landing-page popup's "Client" button goes there) is listed
-  too. Google only accepts a URL from another host in this sitemap when the
+  Two pages on other VP+ subdomains are listed too: the hiring marketplace
+  (hiring.videoproduction.plus, where clients hire editors; the landing-page
+  popup's "Client" button goes there) and the editor checkout
+  (checkout.videoproduction.plus/premium-intro; the pricing CTAs go there).
+  Google only accepts URLs from another host in this sitemap when the
   sitemap is submitted in Search Console under a Domain property for
   videoproduction.plus, which covers every subdomain.
 -->
@@ -21,6 +23,9 @@
   </url>
   <url>
     <loc>https://hiring.videoproduction.plus/</loc>
+  </url>
+  <url>
+    <loc>https://checkout.videoproduction.plus/premium-intro</loc>
   </url>
   <url>
     <loc>https://www.videoproduction.plus/ads</loc>

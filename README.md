@@ -84,9 +84,23 @@ host — keep it that way.
 and a `<url>` entry in `sitemap.xml`.
 
 **Pages held out of Google** (`noindex, follow`, not in the sitemap) until
-their placeholders are replaced: `/clients`, `/client-sprint`, `/tipra`. To
-publish one, change its robots meta to `index, follow` and add it to
-`sitemap.xml`.
+their placeholders are replaced: `/clients`, `/client-sprint`, `/tipra`,
+`/thenewlook`. To publish one, change its robots meta to `index, follow` and
+add it to `sitemap.xml`.
+
+## /thenewlook (preview of the rebrand)
+
+`thenewlook/` is the rebranded editor landing page, positioned around the
+AI Video Engineer offer (AI Skills + marketplace). It is self-contained: its
+own `thenewlook.css` / `thenewlook.js`, Geist from Google Fonts, and new
+images in `media/newlook/` (proof shots carried over from the Editor Access
+Pass funnel, plus a cleaned capture of the AI Skills page). Every path is
+absolute because the page is served at `/thenewlook` with no trailing slash.
+
+To make it the homepage: move its `<main>` content into `index.html` (or
+swap the files), set the canonical/`og:url` to `/`, flip robots to
+`index, follow`, and work through the `TODO(jack)` comments first (pricing,
+dated numbers, the AI-skill claims).
 
 ## Design system
 

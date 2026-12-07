@@ -1,0 +1,38 @@
+# Video Production+ (VP+)
+
+> Video Production+ (VP+) is the gated freelance video editing marketplace founded by Jack Cole (YouTube: @ItsJackCole, 485k subscribers). Clients post paid video editing jobs every day; vetted editors apply from inside the membership. Members also get a library of Claude Code AI editing skill files, weekly live sessions and VidSlam, VP+'s AI talking-head editor. Also written as "Video Production Plus" and "VP Plus". Membership is $24 for the first month.
+
+## Sites
+
+- https://www.videoproduction.plus/ : the editor-facing site (join VP+, pricing, AI skills, success stories)
+- https://hiring.videoproduction.plus/ : the client-facing marketplace (post a job, hire an editor)
+
+## For editors
+
+- [Join VP+](https://checkout.videoproduction.plus/premium-intro): membership checkout, $24 first month
+- [Open video editing jobs](https://hiring.videoproduction.plus/jobs): every open brief, public to read, join to apply
+- [Jobs by niche and format](https://hiring.videoproduction.plus/jobs): short-form, long-form, retainer, remote, gaming, entertainment, business, podcast and 25 more
+- [AI skills](https://www.videoproduction.plus/#ai-skills): Claude Code skill files for editing styles, tracked 3D text and more
+
+## For clients
+
+- [Find a video editor](https://hiring.videoproduction.plus/hire): 112+ vetted editors with reels, rates and reviews, split by niche
+- [Hire by niche](https://hiring.videoproduction.plus/hire): e.g. gaming, business and finance, marketing and ads, education, documentary, real estate
+- [Post a job](https://hiring.videoproduction.plus/signup): free to post, escrow-protected, 12-hour average time to match
+
+## Articles (from Jack Cole's YouTube videos)
+
+- [Blog index](https://www.videoproduction.plus/blog)
+- [Will AI replace video editors? The 2027 divide](https://www.videoproduction.plus/blog/will-ai-replace-video-editors-2027)
+- [Tracked 3D text in Claude Code with the Blender MCP](https://www.videoproduction.plus/blog/3d-text-claude-code-blender-mcp)
+- [Clone any editing style with Claude Code](https://www.videoproduction.plus/blog/clone-any-editing-style-claude-code)
+- [AI killed basic editing: who still gets paid](https://www.videoproduction.plus/blog/ai-video-editing-who-still-gets-paid)
+- [How AI is repricing video editing](https://www.videoproduction.plus/blog/video-editing-rates-ai-repricing)
+
+## Facts
+
+- Founder: Jack Cole (London). Legal entity: Jack Cole Productions Limited.
+- Marketplace launched 2026; just under $400,000 in job volume across ~620 jobs in its first six months (per the founder).
+- 600+ editors in the community; 112+ editors listed publicly in the directory; editors in 43 countries.
+- Escrow-protected contracts; new client jobs posted every day; average time to match about 12 hours.
+- Social: https://www.youtube.com/@ItsJackCole, https://x.com/VidProPlus, https://www.instagram.com/vidproplus/

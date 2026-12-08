@@ -27,6 +27,10 @@
 .post__body h3 { margin: 2rem 0 .75rem; font-size: 1.25rem; font-weight: 700; color: var(--fg); scroll-margin-top: 100px; }
 .post__body a { color: var(--primary); text-decoration: underline; text-decoration-color: hsl(180 74% 63% / .35); text-underline-offset: 3px; }
 .post__body a:hover { text-decoration-color: var(--primary); }
+/* Buttons inside the article keep the site's button colours, not the link colour. */
+.post__body a.btn, .post__cta a.btn { text-decoration: none; }
+.post__body a.btn--primary, .post__cta a.btn--primary { color: #0b0b13; }
+.post__body a.btn--ghost, .post__cta a.btn--ghost { color: var(--fg); }
 .post__body strong { color: var(--fg); }
 .post__body ul, .post__body ol { margin: 0 0 1.5rem; padding-left: 1.4rem; }
 .post__body li { margin: .45rem 0; padding-left: .2rem; }
@@ -82,14 +86,16 @@
 .post__related-grid, .hub__grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 .post-card { display: flex; flex-direction: column; border-radius: var(--radius-lg); border: 1px solid var(--border); background: linear-gradient(180deg, var(--card-2), var(--card)); box-shadow: var(--shadow-card); overflow: hidden; transition: transform .2s ease, border-color .2s ease, box-shadow .25s ease; }
 .post-card:hover { transform: translateY(-3px); border-color: hsl(180 74% 63% / .45); box-shadow: var(--shadow-card), 0 0 40px -14px hsl(180 74% 63% / .5); }
-.post-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+/* YouTube covers are 16:9: height:auto so the width/height attributes never
+   win over the ratio, and the lead card's cover never stretches to the text. */
+.post-card img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; align-self: flex-start; }
 .post-card__body { display: flex; flex-direction: column; gap: .35rem; padding: 1rem 1.1rem 1.2rem; }
 .post-card__body strong { font-size: 1.02rem; line-height: 1.3; letter-spacing: -.01em; }
 .post-card__body > span { font-size: .8rem; color: var(--fg-dim); }
 .post-card__kicker { font-size: .7rem !important; letter-spacing: .18em; text-transform: uppercase; color: var(--primary) !important; font-weight: 700; }
 .post-card__desc { color: var(--fg-muted) !important; font-size: .9rem !important; line-height: 1.5; }
 .post-card--lead { grid-column: 1 / -1; }
-@media (min-width: 860px) { .post-card--lead { flex-direction: row; } .post-card--lead img { width: 56%; aspect-ratio: 16 / 9; } .post-card--lead .post-card__body { justify-content: center; padding: 2rem; } .post-card--lead strong { font-size: 1.6rem; } }
+@media (min-width: 860px) { .post-card--lead { flex-direction: row; } .post-card--lead img { width: 56%; height: auto; aspect-ratio: 16 / 9; align-self: center; } .post-card--lead .post-card__body { justify-content: center; padding: 2rem; } .post-card--lead strong { font-size: 1.6rem; } }
 .hub { padding-top: 3.5rem; }
 .hub__head { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; max-width: 760px; margin-bottom: 2.5rem; }
 .hub .container { position: relative; z-index: 1; }

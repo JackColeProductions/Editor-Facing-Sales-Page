@@ -28,6 +28,7 @@ const AUTHOR = {
   name: "Jack Cole",
   url: "https://www.youtube.com/@ItsJackCole",
   jobTitle: "Founder, Video Production+",
+  image: `${SITE}/media/newlook/jack-avatar.webp`,
   sameAs: ["https://www.youtube.com/@ItsJackCole", "https://x.com/JackCole", "https://www.instagram.com/itsjackcole/"],
   worksFor: { "@id": ORG_ID },
 };
@@ -221,7 +222,7 @@ const faqBlock = (a) => `<section class="post__faq" aria-labelledby="faq-title">
 const dateLabel = (iso) => new Date(iso).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 
 // ---------- load ----------
-const files = fs.readdirSync(SRC).filter((f) => f.endsWith(".md")).sort();
+const files = fs.readdirSync(SRC).filter((f) => f.endsWith(".md") && f !== "README.md").sort();
 const articles = files.map((f) => {
   const raw = fs.readFileSync(path.join(SRC, f), "utf8");
   const cut = raw.indexOf("\n---\n");
@@ -292,7 +293,7 @@ ${nav()}
           <h1>${inline(a.title)}</h1>
           <p class="post__lede">${inline(a.lede)}</p>
           <div class="post__byline">
-            <img src="/media/opt/avatar-1-96.webp" alt="" width="40" height="40" loading="lazy" />
+            <img src="/media/newlook/jack-avatar.webp" alt="Jack Cole" width="40" height="40" loading="lazy" />
             <div><strong>Jack Cole</strong><span>Founder, Video Production+ &middot; ${dateLabel(a.publishedAt)} &middot; ${Math.max(4, Math.round(words(a.body) / 220))} min read</span></div>
           </div>
         </header>
@@ -339,7 +340,7 @@ ${footer()}
   const jsonld = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Blog", "@id": `${url}#blog`, name: "The Video Engineer: the Video Production+ blog", url, description: "Jack Cole's videos on AI video editing, Claude Code editing workflows and the freelance video editing market, written up as articles.", publisher: { "@id": ORG_ID }, author: AUTHOR,
+      { "@type": "Blog", "@id": `${url}#blog`, name: "The Video Engineer: the Video Production+ blog", url, description: "Guides for freelance video editors on landing paying clients, charging more and editing with AI, from Jack Cole, founder of Video Production+ (VP+).", publisher: { "@id": ORG_ID }, author: AUTHOR,
         blogPost: articles.map((a) => ({ "@type": "BlogPosting", "@id": `${SITE}/blog/${a.slug}#article`, headline: a.title, url: `${SITE}/blog/${a.slug}`, datePublished: a.publishedAt, image: `https://i.ytimg.com/vi/${a.videoId}/maxresdefault.jpg` })) },
       { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Video Production+", item: `${SITE}/` }, { "@type": "ListItem", position: 2, name: "Blog", item: url }] },
     ],
@@ -349,7 +350,7 @@ ${footer()}
             <img src="https://i.ytimg.com/vi/${a.videoId}/${big ? "maxresdefault" : "hqdefault"}.jpg" alt="${esc(a.videoTitle)}" width="${big ? 1280 : 480}" height="${big ? 720 : 360}" loading="${big ? "eager" : "lazy"}" decoding="async" />
             <span class="post-card__body"><span class="post-card__kicker">${esc(a.kicker || "Article")}</span><strong>${esc(a.title)}</strong><span class="post-card__desc">${esc(a.description)}</span><span class="post-card__meta">${dateLabel(a.publishedAt)} &middot; ${Math.max(4, Math.round(words(a.body) / 220))} min read &middot; ${esc(a.durationLabel)} video</span></span>
           </a>`;
-  const page = `${head({ title: "Blog: AI video editing, Claude Code workflows and the editing market | Video Production+", description: "Every new Jack Cole video, written up: AI video editing workflows in Claude Code, cloning editing styles, 3D text with the Blender MCP, and who is still getting paid as an editor.", canonical: url, image: `https://i.ytimg.com/vi/${lead.videoId}/maxresdefault.jpg`, imageAlt: lead.videoTitle, type: "website", jsonld })}
+  const page = `${head({ title: "Blog: AI video editing, Claude Code workflows and the editing market | Video Production+", description: "Guides for video editors who want to land paying clients, charge more and edit with AI. Step-by-step, from Jack Cole, founder of Video Production+ (VP+).", canonical: url, image: `https://i.ytimg.com/vi/${lead.videoId}/maxresdefault.jpg`, imageAlt: lead.videoTitle, type: "website", jsonld })}
   <body class="clients-page blog-page">
 ${nav()}
     <main class="post hub">
@@ -357,8 +358,8 @@ ${nav()}
       <div class="container">
         <header class="hub__head">
           <span class="kicker">The Video Engineer</span>
-          <h1>Every video, <span class="grad">written up.</span></h1>
-          <p class="post__lede">Jack Cole runs Video Production+ (VP+), the gated marketplace for freelance video editors, and posts weekly on YouTube about AI editing, Claude Code workflows and where the editing market is going. Each article below is the full breakdown of one video, with the video embedded.</p>
+          <h1>Land clients. Charge more. <span class="grad">Edit with AI.</span></h1>
+          <p class="post__lede">Guides for video editors who want to get paid more, not replaced. Jack Cole runs Video Production+ (VP+), where 600+ editors land paying clients. Each guide below walks through one of his videos step by step: the AI workflows he uses, what clients are paying for right now, and how to become the editor they hire again.</p>
         </header>
         <div class="hub__grid">
           ${card(lead, true)}

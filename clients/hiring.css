@@ -434,6 +434,73 @@
   width: 1.15em;
   height: 1.15em;
 }
+#vpvision .clientTrust,
+#vpvision .clientFaces,
+#vpvision .clientStars {
+  display: flex;
+  align-items: center;
+}
+#vpvision .clientTrust {
+  gap: 9px;
+  justify-content: center;
+  margin: 17px auto 0;
+  color: #34425b;
+  font-size: 12.5px;
+  line-height: 1.2;
+  letter-spacing: -0.024em;
+  font-weight: 570;
+}
+#vpvision .clientFaces img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 1px 4px #142c5d1a;
+}
+#vpvision .clientFaces img + img {
+  margin-left: -9px;
+}
+#vpvision .clientStars {
+  gap: 1px;
+  margin-bottom: 2px;
+  color: #f4a000;
+}
+#vpvision .clientStars svg {
+  width: 12px;
+  height: 12px;
+}
+@container vision (width > 720px) {
+  #vpvision .hero .clientTrust + .actions {
+    margin-top: 22px;
+  }
+}
+@container vision (max-width: 720px) {
+  #vpvision .clientTrust {
+    gap: 7px;
+    margin-top: clamp(6px, 1.2svh, 11px);
+    font-size: 11px;
+    letter-spacing: -0.012em;
+  }
+  #vpvision .clientFaces img {
+    width: 23px;
+    height: 23px;
+    border-width: 1.5px;
+  }
+  #vpvision .clientFaces img + img {
+    margin-left: -8px;
+  }
+  #vpvision .clientStars {
+    margin-bottom: 1px;
+  }
+  #vpvision .clientStars svg {
+    width: 10px;
+    height: 10px;
+  }
+  #vpvision .hero .clientTrust ~ .arc.portfolios {
+    margin-top: 4px;
+  }
+}
+
 #vpvision .hero .terms {
   margin: 13px auto 0;
   max-width: 94%;
@@ -1814,4 +1881,9 @@ body {
 }
 #vpvision .editorChip .star {
   display: inline-flex;
+}
+@media (max-height: 600px) and (max-width: 720px) {
+  #vpvision .hero .clientTrust ~ .arc.portfolios {
+    --cardw: clamp(122px, 22svh, 132px);
+  }
 }

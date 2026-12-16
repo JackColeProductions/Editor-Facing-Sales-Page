@@ -10,6 +10,15 @@
     if (!content) return;
     e.preventDefault();
     body.replaceChildren(content.content.cloneNode(true));
+    // Keep the player in the layout while the exact cover for each clip decodes.
+    for (const video of body.querySelectorAll("video[poster]")) {
+      const poster = new Image();
+      const reveal = () => video.classList.remove("loading-poster");
+      video.classList.add("loading-poster");
+      poster.onload = poster.onerror = reveal;
+      poster.src = video.poster;
+      setTimeout(reveal, 1500);
+    }
     modal.showModal();
     body.scrollTop = 0;
   });

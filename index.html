@@ -144,6 +144,7 @@
     /></noscript>
     <!-- End Meta Pixel Code -->
     <link href="/funnel/profiles.css" rel="stylesheet" />
+    <link href="/funnel/footer.css" rel="stylesheet" />
   </head>
   <body>
     <div class="portal" id="portal" role="dialog" aria-modal="true" aria-labelledby="portalTitle">
@@ -170,7 +171,7 @@
               <div class="row links">
                 <a href="#ai-skills"> AI skills </a><a href="#success-stories"> Editor wins </a
                 ><a href="https://hiring.videoproduction.plus/jobs"> Browse jobs </a><a href="#pricing"> Pricing </a
-                ><a href="https://hiring.videoproduction.plus/"> For clients </a>
+                ><a href="https://hiring.videoproduction.plus/editor-login"> Editor login </a>
               </div>
               <a class="pill compact" href="https://checkout.videoproduction.plus/premium-intro"> Join VP+ ↗ </a>
             </nav>
@@ -1942,8 +1943,8 @@
           </section>
           <section class="directory">
             <div class="dirHead">
-              <div class="cap">Meet the editors</div>
-              <a class="textlink" href="https://hiring.videoproduction.plus/hire"> Browse editors → </a>
+              <div class="cap">Meet VP+ editors</div>
+              <a class="textlink" href="#success-stories"> See editor wins → </a>
             </div>
             <div class="roster">
               <div class="crew">
@@ -3778,9 +3779,9 @@
                 </blockquote>
                 <div class="reviewFoot">
                   <strong> Elijah Edwards </strong
-                  ><a
-                    aria-label="Read the review on Simon D'Mello’s profile"
-                    href="https://hiring.videoproduction.plus/profile/simon-d-mello"
+                  ><button type="button"
+                    aria-label="Read reviews for Simon D'Mello"
+                    data-review-profile="simon-d-mello"
                   >
                     Oct 2026
                     <svg
@@ -3792,7 +3793,7 @@
                       viewBox="0 0 24 24"
                     >
                       <path d="M5 19 19 5M6 5h13v13"></path></svg
-                  ></a>
+                  ></button>
                 </div>
               </article>
               <article>
@@ -3811,9 +3812,9 @@
                 <blockquote>“He is the GOAT and the one who does all the editing for my YT channel”</blockquote>
                 <div class="reviewFoot">
                   <strong> Ori Silver </strong
-                  ><a
-                    aria-label="Read the review on Bhavik Dattani’s profile"
-                    href="https://hiring.videoproduction.plus/profile/bhavik-dattani"
+                  ><button type="button"
+                    aria-label="Read reviews for Bhavik Dattani"
+                    data-review-profile="bhavik-dattani"
                   >
                     Aug 2026
                     <svg
@@ -3825,7 +3826,7 @@
                       viewBox="0 0 24 24"
                     >
                       <path d="M5 19 19 5M6 5h13v13"></path></svg
-                  ></a>
+                  ></button>
                 </div>
               </article>
               <article>
@@ -3847,9 +3848,9 @@
                 </blockquote>
                 <div class="reviewFoot">
                   <strong> Jack Cole </strong
-                  ><a
-                    aria-label="Read the review on Lakshya Singh’s profile"
-                    href="https://hiring.videoproduction.plus/profile/lakshya-singh"
+                  ><button type="button"
+                    aria-label="Read reviews for Lakshya Singh"
+                    data-review-profile="lakshya-singh"
                   >
                     Oct 2026
                     <svg
@@ -3861,7 +3862,7 @@
                       viewBox="0 0 24 24"
                     >
                       <path d="M5 19 19 5M6 5h13v13"></path></svg
-                  ></a>
+                  ></button>
                 </div>
               </article>
             </div>
@@ -4493,21 +4494,16 @@
                 ><img alt="Video Production+" class="blueword" loading="lazy" src="/funnel/brand.webp"
               /></a>
               <div>
-                <b>For clients</b><a href="https://hiring.videoproduction.plus/">Hire an editor</a
-                ><a href="https://hiring.videoproduction.plus/hire">Browse editors</a
-                ><a href="https://hiring.videoproduction.plus/guides">Hiring guides</a
-                ><a href="https://hiring.videoproduction.plus/signup">Post a project free</a>
-              </div>
-              <div>
                 <b>For editors</b><a href="https://hiring.videoproduction.plus/jobs">Browse jobs</a
                 ><a href="#ai-skills">AI skills</a><a href="#success-stories">Editor wins</a
                 ><a href="#pricing">Pricing</a><a href="/blog">Blog</a>
               </div>
               <div>
-                <b>Video Production+</b><a href="https://hiring.videoproduction.plus/support">Support</a
+                <b>Help &amp; info</b><a href="https://hiring.videoproduction.plus/editor-login">Editor login</a
+                ><a href="https://hiring.videoproduction.plus/support">Support</a
                 ><a href="#faq">FAQ</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a>
               </div>
-              <div>
+              <div class="social-links">
                 <b>Follow VP+</b><a href="https://x.com/VidProPlus">X</a
                 ><a href="https://www.instagram.com/vidproplus/">Instagram</a
                 ><a href="https://www.linkedin.com/company/vidproplus/">LinkedIn</a>
@@ -4630,11 +4626,11 @@
         <blockquote>“Great work!”<cite>Elijah Edwards</cite></blockquote>
         <blockquote>“Great!”<cite>Elijah Edwards</cite></blockquote></template
       >
-      <dialog class="portfolio-dialog" aria-label="Editor profile">
-        <div class="profile-heading">Editor profile<button type="button" aria-label="Close profile">×</button></div>
+      <dialog class="portfolio-dialog" aria-label="Client reviews">
+        <div class="profile-heading">Client reviews<button type="button" aria-label="Close reviews">×</button></div>
         <div class="profile-body"></div>
         <div class="profile-cta">
-          <a class="pill primary" href="https://hiring.videoproduction.plus/signup">Post a project free →</a>
+          <a class="pill primary" href="https://hiring.videoproduction.plus/jobs">Browse jobs →</a>
         </div>
       </dialog>
     </main>

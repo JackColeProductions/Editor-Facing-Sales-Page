@@ -3,10 +3,11 @@
   const modal = document.querySelector(".portfolio-dialog");
   const body = modal.querySelector(".profile-body");
   document.addEventListener("click", (e) => {
-    const link = e.target.closest("a");
+    const link = e.target.closest("a, button[data-review-profile]");
     if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || !modal.showModal) return;
-    const match = link.pathname.match(/^\/profile\/([\w-]+)\/?$/);
-    const content = match && document.getElementById("profile-" + match[1]);
+    const match = link.pathname?.match(/^\/profile\/([\w-]+)\/?$/);
+    const profile = link.dataset.reviewProfile || match?.[1];
+    const content = profile && document.getElementById("profile-" + profile);
     if (!content) return;
     e.preventDefault();
     body.replaceChildren(content.content.cloneNode(true));
@@ -23,7 +24,9 @@
     body.scrollTop = 0;
   });
   modal.querySelector("button").onclick = () => modal.close();
-  modal.addEventListener("close", () => body.replaceChildren());
+  modal.addEventListener("close", () => {
+    if (!modal.open) body.replaceChildren();
+  });
   modal.addEventListener("click", (e) => {
     if (e.target === modal) modal.close();
   });

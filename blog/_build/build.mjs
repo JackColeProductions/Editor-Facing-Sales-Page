@@ -156,7 +156,7 @@ function footer() {
           <ul class="footer__nav">
             <li><a href="/blog">Blog</a></li>
             <li><a href="${HIRING}/jobs">Video editing jobs</a></li>
-            <li><a href="${HIRING}/hire">Hire a video editor</a></li>
+            <li><a href="${HIRING}/editor-login">Editor login</a></li>
             <li><a href="/#ai-skills">AI Skills</a></li>
             <li><a href="/#pricing">Pricing</a></li>
           </ul>

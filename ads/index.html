@@ -1,34 +1,16 @@
 <!doctype html>
-<!--
-  ADS landing page — served at /ads
-  Offer: ecom brands join the platform for infinite ad creatives on demand —
-  AI ads, AI UGC, and classic ads — pay per video, delivered in 24-48 hours.
-  A Video Production+ × Epic Ads Lab collaboration.
 
-  Reuses the root design system (../styles.css) and interactions (../script.js)
-  plus the clients-page scoped styles (body carries .clients-page) so the fans,
-  marquee, and section treatments render identically. Ads-only additions
-  (partnership section, formats grid, collab pill, letter avatars) are scoped
-  under .ads-page at the end of ../styles.css.
-
-  NOTE FOR JACK: placeholders to replace before going live are marked PLACEHOLDER.
-  - Funnel: every button scrolls to #pricing; the pricing card's CTA opens
-    the signup portal (https://hiring.videoproduction.plus/signup).
-  - Pricing copy assumes pay-per-video with escrow — confirm the exact model.
-  - Partnership stats come from Epic Ads Lab's public pages (epicadslab.com +
-    the Ad Creators Lab Skool) — confirm the numbers Camilo wants quoted.
--->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Video Production+ × Ad Creators Lab | Infinite Ad Creatives On Demand, Delivered in 24-48 Hours</title>
-    <meta name="description" content="The best in the ad space teamed up with the best in the editing space. Ecom brands get AI ads, AI UGC, and classic ad edits on demand. Pay per video, delivered in 24-48 hours." />
+    <title>Video Production+ | Infinite Ad Creatives On Demand, Delivered in 24-48 Hours</title>
+    <meta name="description" content="Ecom brands get AI ads, AI UGC, and classic ad edits on demand. Pay per video, delivered in 24-48 hours." />
     <meta name="author" content="Video Production+" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://www.videoproduction.plus/ads" />
     <meta property="og:site_name" content="Video Production+" />
-    <meta property="og:title" content="Video Production+ × Ad Creators Lab | Infinite Ad Creatives On Demand" />
+    <meta property="og:title" content="Video Production+ | Infinite Ad Creatives On Demand" />
     <meta property="og:description" content="AI ads, AI UGC, and classic ad edits from elite, vetted editors. Pay per video. Delivered in 24-48 hours. No retainers. No subscriptions." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -37,7 +19,7 @@
     <meta property="og:image" content="https://www.videoproduction.plus/media/og-ads.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Video Production+ x Ad Creators Lab: Every ad your brand needs, delivered in 24-48 hours." />
+    <meta property="og:image:alt" content="Video Production+: Every ad your brand needs, delivered in 24-48 hours." />
     <meta name="twitter:image" content="https://www.videoproduction.plus/media/og-ads.jpg" />
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="icon" type="image/png" sizes="192x192" href="/media/brand/icon-192.png" />
@@ -53,7 +35,7 @@
           <img src="../media/VPP%20logo.png" alt="Video Production+" class="nav__logo" />
         </a>
         <nav class="nav__pill" aria-label="Primary">
-          <a href="#partnership">The Partnership</a>
+          <a href="#formats">Ad formats</a>
           <a href="#pricing">Pricing</a>
           <a href="#faq">FAQ</a>
         </nav>
@@ -77,14 +59,7 @@
 
       <div class="container hero__inner">
         <div class="hero__content">
-          <!-- Collab lockup takes the trusted-pill slot — the partnership IS
-               the credibility play on this page. -->
-          <div class="trusted-pill ads-collab-pill">
-            <img class="ads-collab-pill__vpp" src="../media/VPP%20logo.png" alt="Video Production+" />
-            <span class="ads-collab-pill__x" aria-hidden="true">×</span>
-            <img class="ads-collab-pill__eal" src="../media/epic-ads-lab-logo.png" alt="" />
-            <span class="ads-collab-pill__name">Ad Creators Lab</span>
-          </div>
+
 
           <h1 class="hero__title">
             Every ad your brand needs.<br />
@@ -150,8 +125,8 @@
             </svg>
           </span>
           <div class="stat__body">
-            <div class="stat__num">$150M<span class="plus">+</span></div>
-            <div class="stat__label">Ad Spend Behind the Frameworks</div>
+            <div class="stat__num">$0</div>
+            <div class="stat__label">To Post a Project</div>
           </div>
         </div>
         <div class="stat">
@@ -171,74 +146,10 @@
       </div>
     </section>
 
-    <!-- ============ THE PARTNERSHIP ============ -->
-    <!-- PLACEHOLDER: stats sourced from Epic Ads Lab public pages — confirm. -->
-    <section id="partnership" class="section partners">
-      <div class="partners__atmosphere" aria-hidden="true">
-        <div class="partners__glow partners__glow--eal"></div>
-        <div class="partners__glow partners__glow--vpp"></div>
-      </div>
-      <div class="container">
-        <header class="section__head">
-          <span class="kicker">THE PARTNERSHIP</span>
-          <h2 class="section__title">
-            The best in ads.<br>
-            The best in <span class="grad grad--glow">editing.</span>
-          </h2>
-          <p class="section__lede">
-            Ad Creators Lab brings the frameworks behind $150M+ in ad spend.
-            VP+ brings the largest bench of elite, vetted editors. One platform.
-          </p>
-        </header>
 
-        <div class="partners__grid">
-          <article class="partners__card partners__card--eal">
-            <div class="partners__logo">
-              <img src="../media/epic-ads-lab-logo.png" alt="Ad Creators Lab" />
-              <span class="partners__wordmark">AD CREATORS LAB</span>
-            </div>
-            <p class="partners__role">The best in the ad space</p>
-            <p class="partners__desc">
-              Camilo Castaneda's team has managed <strong>$150M+ in ad spend</strong>,
-              scaled accounts past $1M/month, and ships 1,000+ ad creatives a month
-              for DTC and ecom brands.
-            </p>
-            <ul class="partners__stats">
-              <li><strong>$150M+</strong><span>ad spend managed</span></li>
-              <li><strong>1,000+</strong><span>ads shipped monthly</span></li>
-              <li><strong>35+</strong><span>enterprise brands</span></li>
-            </ul>
-          </article>
-
-          <div class="partners__x" aria-hidden="true"><span>×</span></div>
-
-          <article class="partners__card partners__card--vpp">
-            <div class="partners__logo">
-              <img src="../media/VPP%20logo.png" alt="Video Production+" />
-            </div>
-            <p class="partners__role">The best in the editing space</p>
-            <p class="partners__desc">
-              The gated marketplace where <strong>600+ elite, vetted editors</strong>
-              have delivered 2,500+ projects for creators and brands. Every editor
-              is portfolio-reviewed before they touch a single frame.
-            </p>
-            <ul class="partners__stats">
-              <li><strong>600+</strong><span>vetted editors</span></li>
-              <li><strong>2,500+</strong><span>projects delivered</span></li>
-              <li><strong>24-48h</strong><span>turnarounds</span></li>
-            </ul>
-          </article>
-        </div>
-
-        <p class="partners__claim">
-          Together: one platform that serves <strong>all</strong> your ad needs.
-          AI ads, AI UGC, classic ads. On demand.
-        </p>
-      </div>
-    </section>
 
     <!-- ============ AD FORMATS ============ -->
-    <section class="section formats">
+    <section class="section formats" id="formats">
       <div class="container">
         <header class="section__head">
           <span class="kicker">EVERY FORMAT</span>
@@ -262,7 +173,7 @@
             <h3 class="formats__title">AI Ads</h3>
             <p class="formats__desc">
               Scroll-stopping AI formats your competitors haven't caught up to yet,
-              produced with the systems taught inside Ad Creators Lab.
+              edited to match your brand and brief.
             </p>
             <div class="formats__tags">
               <span class="tag tag--violet">Claymation</span>
@@ -409,7 +320,7 @@
                 </span>
                 <div>
                   <p class="pricing__feature-title">Elite, vetted editors trained on winning ad frameworks.</p>
-                  <p class="pricing__feature-desc">VP+ vets the talent. Ad Creators Lab supplies the playbook.</p>
+                  <p class="pricing__feature-desc">Choose an editor with experience in your niche.</p>
                 </div>
               </li>
               <li>
@@ -682,7 +593,7 @@
 
         <div class="vs">
           <article class="vs__card">
-            <h3 class="vs__card-title">VP+ × Ad Creators Lab</h3>
+            <h3 class="vs__card-title">VP+</h3>
             <ul class="vs__bullets">
               <li>
                 <span class="vs__check" aria-hidden="true">✓</span>
@@ -701,7 +612,7 @@
               <li>
                 <span class="vs__check" aria-hidden="true">✓</span>
                 <div class="vs__bullet">
-                  <p class="vs__bullet-title">Editors vetted by VP+, frameworks from Ad Creators Lab.</p>
+                  <p class="vs__bullet-title">Choose from vetted VP+ editors.</p>
                   <p class="vs__bullet-why">So every edit is built to convert, not just to look pretty.</p>
                 </div>
               </li>
@@ -842,20 +753,11 @@
                   <span class="faq__toggle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
                 </summary>
                 <div class="faq__answer">
-                  <p>Elite editors from the VP+ marketplace, every one portfolio-reviewed and vetted before they can take work. They're matched to your brief by niche and work from Ad Creators Lab's ad creative frameworks.</p>
+                  <p>Elite editors from the VP+ marketplace, every one portfolio-reviewed and vetted before they can take work. They're matched to your brief by niche.</p>
                 </div>
               </details>
 
-              <details class="faq__item">
-                <summary>
-                  <span class="faq__q-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
-                  <span class="faq__q-text">What's the Ad Creators Lab connection?</span>
-                  <span class="faq__toggle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
-                </summary>
-                <div class="faq__answer">
-                  <p>This platform is a collaboration. Ad Creators Lab, the team behind $150M+ in managed ad spend and 1,000+ ads a month, brings the creative strategy and frameworks. VP+ brings 600+ elite, vetted editors. The best in the ad space, working with the best in the editing space.</p>
-                </div>
-              </details>
+
 
               <details class="faq__item">
                 <summary>
@@ -894,7 +796,7 @@
 
           <div class="faq__right">
             <div class="faq__visual">
-              <img src="../media/dsc06085.jpg" alt="The VP+ and Ad Creators Lab founders together with the editor community behind them" loading="lazy" />
+              <img src="../media/dsc06085.jpg" alt="The VP+ editor community" loading="lazy" />
               <span class="faq__badge">
                 <span class="faq__badge-dot" aria-hidden="true"></span>
                 <span><strong>600+ Editors</strong> On Standby</span>
@@ -946,8 +848,7 @@
             <img src="../media/VPP%20logo.png" alt="Video Production+" />
           </a>
           <p class="footer__tagline">
-            The on-demand ad creative platform. A collaboration between
-            Video Production+ and Ad Creators Lab.
+            On-demand ad editing from Video Production+.
           </p>
           <div class="footer__socials">
             <a class="footer__social" href="https://x.com/VidProPlus" aria-label="X (Twitter)" target="_blank" rel="noopener">
@@ -965,7 +866,7 @@
         <div class="footer__col">
           <h4 class="footer__heading">Explore</h4>
           <ul class="footer__nav">
-            <li><a href="#partnership">The Partnership</a></li>
+
             <li><a href="#pricing">Pricing</a></li>
             <li><a href="#platform">How It Works</a></li>
             <li><a href="#faq">FAQ</a></li>
@@ -976,7 +877,7 @@
           <h4 class="footer__heading">For Brands</h4>
           <ul class="footer__nav">
             <li><a href="#pricing">Get Ads</a></li>
-            <li><a href="https://www.epicadslab.com/" target="_blank" rel="noopener">Ad Creators Lab</a></li>
+
             <li><a href="/clients">Hire an editor</a></li>
             <li><a href="/">For editors</a></li>
             <li><a href="mailto:Jack@vidproplus.co">Contact</a></li>
@@ -998,7 +899,7 @@
 
       <div class="footer__bottom">
         <div class="container footer__bottom-inner">
-          <span>© <span id="year"></span> Video Production+. In collaboration with Ad Creators Lab.</span>
+          <span>© <span id="year"></span> Video Production+.</span>
           <nav class="footer__legal-links" aria-label="Legal">
             <a href="/terms">Terms</a>
             <a href="/privacy">Privacy</a>

@@ -5062,10 +5062,9 @@ html.rv-init .rv--fade  { transform: none; }
 html.rv-init .rv.rv-in  { opacity: 1; transform: none; }
 
 /* =========================================================
-   Ads page (/ads) — VP+ × Epic Ads Lab collab
+   Ads page (/ads) — Video Production+
    Scoped to .ads-page (the body also carries .clients-page for
-   the shared fans/marquee/section treatments). Epic Ads Lab
-   brand gradient sampled from their logo:
+   the shared fans/marquee/section treatments). Accent colours:
    magenta #dc015d → violet #980075 → blue #1051b8.
    ========================================================= */
 

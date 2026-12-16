@@ -1,0 +1,114 @@
+html:has(.portfolio-dialog[open]) {
+  overflow: hidden;
+}
+#vpvision .portfolio-dialog {
+  padding: 0;
+  overflow: hidden;
+  max-height: 90dvh;
+  width: min(95vw, 890px);
+  border-radius: 22px;
+  border: 0;
+  background: white;
+  color: #101724;
+  margin: auto;
+}
+#vpvision .portfolio-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+#vpvision .portfolio-dialog::backdrop {
+  background: #0916309e;
+  backdrop-filter: blur(5px);
+}
+#vpvision .profile-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #0959ed;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 10px 4%;
+  border-bottom: 1px solid #dce5f6;
+}
+#vpvision .profile-heading button {
+  color: #26354f;
+  display: grid;
+  place-items: center;
+  font-size: 21px;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #eef3fb;
+}
+#vpvision .profile-body {
+  padding: 24px 4%;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: #b8c7df transparent;
+  overflow-wrap: anywhere;
+}
+#vpvision .profile-body .who {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+#vpvision .profile-body .who img {
+  height: 66px;
+  width: 66px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+#vpvision .profile-body .who h2 {
+  font-size: clamp(24px, 4vw, 34px);
+  margin: 0 0 6px;
+}
+#vpvision .profile-body .stars {
+  color: #e79300;
+}
+#vpvision .profile-body p {
+  color: #445270;
+  margin: 16px 0;
+}
+#vpvision .profile-body .examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 16px;
+}
+#vpvision .profile-body :is(video, iframe) {
+  aspect-ratio: 16/9;
+  border: none;
+  width: 100%;
+  background: #111927;
+  border-radius: 14px;
+}
+#vpvision .profile-body h3 {
+  font-size: 23px;
+  margin: 26px 0 6px;
+}
+#vpvision .profile-body blockquote {
+  line-height: 1.55;
+  margin: 0;
+  padding: 16px 0;
+  border-bottom: 1px solid #e2e9f6;
+  font-size: 16px;
+}
+#vpvision .profile-body cite {
+  display: block;
+  font-size: 14px;
+  margin-top: 8px;
+  color: #4b5770;
+  font-style: normal;
+  font-weight: 700;
+}
+#vpvision .profile-cta {
+  display: flex;
+  justify-content: center;
+  padding: 14px 4%;
+  border-top: 1px solid #dce5f6;
+}
+#vpvision .profile-cta .pill {
+  font-size: 16px;
+}

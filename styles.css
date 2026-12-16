@@ -5720,3 +5720,54 @@ html.rv-init .rv.rv-in  { opacity: 1; transform: none; }
 @media (max-width: 768px) {
   .aiskills__steps { grid-template-columns: 1fr; gap: .7rem; }
 }
+
+/* Shared public pages use the same type, colors and logo as the VP+ funnel. */
+@font-face {
+  font-family: "VP DM";
+  src: url("/funnel/vp.woff") format("woff");
+  font-weight: 400 800;
+  font-display: swap;
+}
+body:is(.legal-page,.blog-page) {
+  --font-sans: "VP DM", system-ui, sans-serif;
+  --bg: #fff;
+  --bg-elev: #f6f9ff;
+  --card: #fff;
+  --card-2: #fff;
+  --border: #d9e3f2;
+  --border-soft: #e3eaf4;
+  --fg: #0a101a;
+  --fg-muted: #394960;
+  --fg-dim: #526076;
+  --primary: #0756e9;
+  --primary-2: #003998;
+  --mint: #1269ed;
+  --shadow-card: 0 12px 32px -16px #173b711f;
+  background: linear-gradient(#fff, #eff6ff 320px, #fff 800px) no-repeat #fff;
+  overflow-wrap: anywhere;
+}
+:is(.legal-page,.blog-page) :focus-visible { outline-color: var(--primary); }
+:is(.legal-page,.blog-page) header.nav {
+  background: #fffffff7;
+  border-bottom: 1px solid var(--border-soft);
+}
+:is(.legal-page,.blog-page) .nav__logo, .blog-page .footer__logo img {
+  width: clamp(144px, 47vw, 212px);
+  height: auto;
+  max-width: 100%;
+}
+.legal-page .legal-back { color: var(--primary); font-weight: 600; }
+.legal-page .legal { padding-top: clamp(2rem, 6vw, 4rem); }
+.legal-page .legal__title { text-transform: none; letter-spacing: -.055em; line-height: 1.1; }
+.legal-page .legal__body h2 { letter-spacing: -.035em; }
+.legal-page .legal__body :is(p,li) { font-size: 1rem; }
+.legal-page .legal__table th, .legal-page .legal__toc { background: var(--bg-elev); }
+.legal-page .legal__eyebrow, .blog-page .kicker {
+  background: #eff5ff;
+  border-color: #ccdefe;
+  color: #064ac4;
+  align-self: flex-start;
+  letter-spacing: .08em;
+}
+.legal-page .footer { padding: 0; }
+.legal-page .footer__bottom { margin-top: 0; border: none; }

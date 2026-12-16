@@ -91,7 +91,7 @@ function head({ title, description, canonical, image, imageAlt, type = "article"
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#080810" />
+    <meta name="theme-color" content="#ffffff" />
     <title>${esc(title)}</title>
     <meta name="description" content="${esc(description)}" />
     <meta name="author" content="Jack Cole" />
@@ -112,8 +112,6 @@ function head({ title, description, canonical, image, imageAlt, type = "article"
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="icon" type="image/png" sizes="192x192" href="/media/brand/icon-192.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.cdnfonts.com" crossorigin />
-    <link href="https://fonts.cdnfonts.com/css/lufga" rel="stylesheet" />
     <link rel="stylesheet" href="/styles.css" />
     <link rel="stylesheet" href="/blog/blog.css" />
     <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
@@ -123,7 +121,7 @@ function nav() {
   return `    <header class="nav" id="top">
       <div class="container nav__inner">
         <a class="nav__brand" href="/" aria-label="Video Production Plus home">
-          <img src="/media/VPP%20logo.png" alt="Video Production+" class="nav__logo" />
+          <img src="/funnel/brand.webp" alt="Video Production+" class="nav__logo" />
         </a>
         <nav class="nav__pill" id="navPill" aria-label="Primary">
           <a href="/blog">Blog</a>
@@ -145,7 +143,7 @@ function footer() {
   return `    <footer class="footer">
       <div class="container footer__inner footer__inner--slim">
         <div class="footer__brand">
-          <a class="footer__logo" href="/" aria-label="Video Production+ home"><img src="/media/VPP%20logo.png" alt="Video Production+" /></a>
+          <a class="footer__logo" href="/" aria-label="Video Production+ home"><img src="/funnel/brand.webp" alt="Video Production+" /></a>
           <p class="footer__tagline">The gated marketplace where high-paying clients come looking for elite video editors.</p>
           <div class="footer__socials">
             <a class="footer__social" href="https://www.youtube.com/@ItsJackCole" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
@@ -180,9 +178,9 @@ function footer() {
 }
 const videoEmbed = (a) => `<figure class="post__video" data-video="${a.videoId}">
   <button class="post__play" type="button" aria-label="Play: ${esc(a.videoTitle)}">
-    <img src="https://i.ytimg.com/vi/${a.videoId}/maxresdefault.jpg" alt="${esc(a.videoTitle)}" width="1280" height="720" loading="eager" decoding="async" fetchpriority="high" />
+    <img onerror="this.hidden=true" src="https://i.ytimg.com/vi/${a.videoId}/maxresdefault.jpg" alt="${esc(a.videoTitle)}" width="1280" height="720" loading="eager" decoding="async" fetchpriority="high" />
     <span class="post__play-btn" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-    <span class="post__play-meta"><span>Watch on YouTube</span><span>${esc(a.durationLabel)}</span></span>
+    <span class="post__play-meta"><span>Watch here</span><span>${esc(a.durationLabel)}</span></span>
   </button>
   <figcaption>${esc(a.videoTitle)} &middot; Jack Cole on YouTube</figcaption>
 </figure>`;
@@ -306,7 +304,7 @@ ${faqBlock(a)}
           <h2 id="related-title">Keep reading</h2>
           <div class="post__related-grid">${related.map((r) => `
             <a class="post-card" href="/blog/${r.slug}">
-              <img src="https://i.ytimg.com/vi/${r.videoId}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async" />
+              <img onerror="this.hidden=true" src="https://i.ytimg.com/vi/${r.videoId}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async" />
               <span class="post-card__body"><strong>${esc(r.shortTitle || r.title)}</strong><span>${dateLabel(r.publishedAt)}</span></span>
             </a>`).join("")}
           </div>
@@ -347,7 +345,7 @@ ${footer()}
   };
   const [lead, ...rest] = articles;
   const card = (a, big) => `<a class="post-card${big ? " post-card--lead" : ""}" href="/blog/${a.slug}">
-            <img src="https://i.ytimg.com/vi/${a.videoId}/${big ? "maxresdefault" : "hqdefault"}.jpg" alt="${esc(a.videoTitle)}" width="${big ? 1280 : 480}" height="${big ? 720 : 360}" loading="${big ? "eager" : "lazy"}" decoding="async" />
+            <img onerror="this.hidden=true" src="https://i.ytimg.com/vi/${a.videoId}/${big ? "maxresdefault" : "hqdefault"}.jpg" alt="${esc(a.videoTitle)}" width="${big ? 1280 : 480}" height="${big ? 720 : 360}" loading="${big ? "eager" : "lazy"}" decoding="async" />
             <span class="post-card__body"><span class="post-card__kicker">${esc(a.kicker || "Article")}</span><strong>${esc(a.title)}</strong><span class="post-card__desc">${esc(a.description)}</span><span class="post-card__meta">${dateLabel(a.publishedAt)} &middot; ${Math.max(4, Math.round(words(a.body) / 220))} min read &middot; ${esc(a.durationLabel)} video</span></span>
           </a>`;
   const page = `${head({ title: "Blog: AI video editing, Claude Code workflows and the editing market | Video Production+", description: "Guides for video editors who want to land paying clients, charge more and edit with AI. Step-by-step, from Jack Cole, founder of Video Production+ (VP+).", canonical: url, image: `https://i.ytimg.com/vi/${lead.videoId}/maxresdefault.jpg`, imageAlt: lead.videoTitle, type: "website", jsonld })}

@@ -112,3 +112,14 @@ html:has(.portfolio-dialog[open]) {
 #vpvision .profile-cta .pill {
   font-size: 16px;
 }
+#vpvision .profile-body video {
+  transition: opacity 230ms ease;
+}
+#vpvision .profile-body video.loading-poster {
+  opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  #vpvision .profile-body video {
+    transition: none;
+  }
+}

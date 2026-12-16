@@ -1684,7 +1684,13 @@
   padding-top: 16px;
   font-size: clamp(13px, 1.02cqw, 15px);
 }
-#vpvision .reviewFoot a {
+#vpvision .reviewFoot button {
+  font: inherit;
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  min-height: 36px;
   display: flex;
   align-items: center;
   gap: 6px;
@@ -1692,7 +1698,7 @@
   text-decoration: none;
   color: #46638a;
 }
-#vpvision .reviewFoot a:hover {
+#vpvision .reviewFoot button:hover {
   text-decoration: underline;
 }
 #vpvision .feature.wall {
@@ -1907,21 +1913,6 @@
   justify-content: center;
   margin: 28px auto 15px;
 }
-#vpvision footer {
-  display: flex;
-  justify-content: space-between;
-  gap: 21px;
-  align-items: center;
-  flex-wrap: wrap;
-  padding: 35px var(--gutter);
-  font-size: 15px;
-}
-#vpvision footer > div {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 26px;
-}
 #vpvision .top nav .logo img {
   height: auto;
 }
@@ -2034,7 +2025,7 @@
   #vpvision .reviews {
     grid-template-columns: 1fr;
   }
-  #vpvision .reviewFoot a {
+  #vpvision .reviewFoot button {
     min-height: 35px;
   }
   #vpvision .wall h2 {
@@ -2051,9 +2042,6 @@
   }
   #vpvision .lastCall .actions {
     gap: 9px;
-  }
-  #vpvision footer {
-    justify-content: center;
   }
   #vpvision .priceBox .closingbrand {
     width: 156px;
@@ -2095,43 +2083,9 @@
   width: min(1220px, 89%);
   margin-inline: auto;
 }
-:where(#vpvision) .blueword {
-  display: block;
-  width: clamp(160px, 16vw, 210px);
-  height: auto;
-}
 :where(#vpvision) .reviewnum {
   display: flex;
   align-items: center;
-}
-:where(#vpvision) .pagefoot a:hover {
-  color: var(--blue);
-}
-:where(#vpvision) .pagefoot {
-  border-top: 1px solid var(--rule);
-  background: #fff;
-}
-:where(#vpvision) .pagefoot .frame {
-  padding-block: 60px;
-  display: grid;
-  grid-template-columns: 1.55fr 1fr 1fr 1fr;
-  gap: 32px;
-}
-:where(#vpvision) .pagefoot a,
-:where(#vpvision) .pagefoot b {
-  display: block;
-  font-size: 15px;
-  text-decoration: none;
-}
-:where(#vpvision) .pagefoot b {
-  margin-bottom: 15px;
-}
-:where(#vpvision) .pagefoot .frame > div a {
-  margin-top: 8px;
-  color: #526076;
-}
-:where(#vpvision) .pagefoot .frame > div a:hover {
-  color: var(--blue);
 }
 :where(#vpvision) .portrait {
   width: 53px;
@@ -2188,36 +2142,10 @@
   max-width: 33em;
   text-wrap: balance;
 }
-#vpvision .pagefoot .frame > div a {
-  color: var(--muted);
-}
-#vpvision .pagefoot .frame > div a:hover {
-  color: var(--blue);
-}
 #vpvision .arc.showcase .opening {
   cursor: default !important;
 }
-@media (max-width: 990px) {
-  :where(#vpvision) .pagefoot .frame {
-    grid-template-columns: repeat(3, 1fr);
-  }
-  :where(#vpvision) .foot-logo {
-    grid-column: 1/-1;
-  }
-}
 @media (max-width: 720px) {
-  :where(#vpvision) .blueword {
-    width: clamp(128px, 39vw, 186px);
-  }
-  :where(#vpvision) .pagefoot .frame {
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
-    padding-block: 40px;
-  }
-  :where(#vpvision) .pagefoot a,
-  :where(#vpvision) .pagefoot b {
-    font-size: 14px;
-  }
   #vpvision .dirHead a {
     font-size: 13px;
   }
@@ -2797,14 +2725,6 @@ body:has(.filmPlayer[open]) {
   text-underline-offset: 3px;
   margin: 16px auto 0;
   font-size: 15px;
-}
-#vpvision .pagefoot p {
-  margin: 0 auto;
-  padding: 18px 0 35px;
-  color: #526076;
-  font-size: 14px;
-  width: min(1220px, 89%);
-  border-top: 1px solid #e2e9f4;
 }
 #vpvision .tour video {
   display: block;

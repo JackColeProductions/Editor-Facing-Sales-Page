@@ -1,0 +1,10 @@
+# https://www.videoproduction.plus/robots.txt
+#
+# Everything is crawlable. Unfinished pages are kept out of Google with a
+# <meta name="robots" content="noindex"> tag instead: a page has to stay
+# crawlable here for Google to be able to read that tag.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.videoproduction.plus/sitemap.xml
